@@ -1,6 +1,6 @@
 /* Estilos compartidos — marca Denisse Armijos
    Fondo papel, negro para textos y bloques, acento celeste y detalles en naranja.
-   Títulos en Newsreader, textos e interfaz en IBM Plex Sans. */
+   Títulos en Bodoni Moda (provisional), textos e interfaz en Arimo. */
 :root {
   --tinta: #111214;        /* negro: textos, logotipo, bloques */
   --papel: #F7F7F5;        /* fondos */
@@ -15,8 +15,8 @@
   --texto-2: #4A4A50;      /* texto secundario sobre claro */
   --texto-azul-2: #BDBDC2; /* texto secundario sobre negro */
 
-  --display: "Newsreader", Georgia, "Times New Roman", serif;
-  --body: "IBM Plex Sans", Arial, "Helvetica Neue", sans-serif;
+  --display: "Bodoni Moda", Georgia, "Times New Roman", serif;
+  --body: "Arimo", Arial, "Helvetica Neue", sans-serif;
   --max: 1180px;
   --gutter: max(24px, env(safe-area-inset-left, 0px));
   color-scheme: light;
